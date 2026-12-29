@@ -1,0 +1,19 @@
+﻿Kurulumdan önce: Docker Desktop ve Ollama gerekli
+
+Akıllı Kiler çalışmak için iki dış bileşene ihtiyaç duyar. Kurulum bunları yüklemez; lütfen önce kendiniz kurun.
+
+1) Docker Desktop (veritabanı için zorunlu)
+   - https://www.docker.com/products/docker-desktop adresinden indirip kurun ve çalıştırın.
+   - Uygulama PostgreSQL 16 veritabanını Docker'da çalıştırır.
+
+2) Ollama (yapay zeka tarif önerisi için)
+   - https://ollama.com adresinden indirip kurun.
+   - Ardından komut satırında modeli indirin:  ollama pull qwen2.5:7b
+   - Ollama olmadan uygulama açılır, yalnızca "Ne pişirsem?" özelliği kullanılamaz.
+
+Kurulumdan sonra yapılacaklar (kurulum klasöründe):
+   a) .env.example dosyasını .env olarak kopyalayın ve veritabanı kullanıcı adı ile parolasını doldurun.
+   b) Komut satırında kurulum klasöründe:  docker compose up -d
+   c) appsettings.example.json dosyasını appsettings.Local.json olarak kopyalayın ve
+      bağlantı dizesindeki Database, Username, Password alanlarını .env ile aynı değerlerle doldurun.
+   d) Uygulamayı başlatın. Veritabanı ilk açılışta örnek verilerle otomatik oluşturulur.

@@ -486,3 +486,7 @@ $RECYCLE.BIN/
 appsettings.Local.json
 **/appsettings.Local.json
 *.user
+
+## Akilli Kiler: yayin ciktisi ve kurulum dosyasi
+publish/
+AkilliKiler_Setup.exe
